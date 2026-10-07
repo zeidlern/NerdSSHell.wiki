@@ -1,0 +1,16 @@
+## NerdSSHell manual
+
+- [Home and feature overview](Home)
+- [Installation and upgrades](Installation)
+- [Install with Codex](Install-with-Codex)
+- [Connections and trust](Connections-and-Trust)
+- [Sessions and workspace](Sessions-and-Workspace)
+- [File SFTP](File-SFTP)
+- [Actions and workbench](Actions-and-Workbench)
+- [Scratchpad and alerts](Scratchpad-and-Alerts)
+- [Preferences and data](Preferences-and-Data)
+- [Keyboard shortcuts](Keyboard-Shortcuts)
+- [Troubleshooting](Troubleshooting)
+- [Security and privacy](Security-and-Privacy)
+- [Maintainer publication](Maintainer-Publication)
+- [Publish the Wiki](Publishing-the-Wiki)
