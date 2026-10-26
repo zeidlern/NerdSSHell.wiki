@@ -6,19 +6,21 @@
 
 **Most users:** install an official Windows x64 release. Node.js, Git and Codex are not prerequisites for running an installer-built app. Electron and the application runtime are bundled.
 
-**Source builds:** build a selected revision on Windows for evaluation or contribution. This requires Git, Node.js/npm and network access for dependencies and packaging tools. Source-build instructions do not grant redistribution rights; read [LICENSE](https://github.com/zeidlern/NerdSSHell/blob/main/LICENSE).
+**Source builds:** build a selected revision on Windows for evaluation or contribution. This requires Git, Node.js/npm and network access for dependencies and packaging tools. For NerdSSHell 1.2.6, building and redistributing covered source or binaries are permitted under [GPLv3](https://github.com/zeidlern/NerdSSHell/blob/main/LICENSE), including its source-delivery and notice obligations; earlier releases may have different terms.
 
 Check [Releases](https://github.com/zeidlern/NerdSSHell/releases) for available assets, signing status and known limitations. A source archive is not a Windows installer. Use source builds when no Windows asset is available.
 
 ## Requirements
 
-Use Windows 11 x64, a normal Windows user account, and adequate free disk space. Source builds need substantially more disk space than the installed application. The Node 22 line is used by the project's CI; use an up-to-date **Node 22 x64 build at least 22.12.0**, not an arbitrary newer major version merely because it installs. Reopen PowerShell after installing Git/Node so PATH updates take effect.
+Use Windows 11 x64, a normal Windows user account, and adequate free disk space. Source builds need substantially more disk space than the installed application. The project's CI uses **Node 22.23.4 x64**; for source builds, use **22.23.4 or later within Node 22.x**, or **24.22.1 or later within Node 24.x**, on x64. Reopen PowerShell after installing Git/Node so PATH updates take effect.
 
 For remote work, you need a reachable SSH server, an authorized username and password/key/agent. File transfer requires the server's SFTP subsystem. Persistent mode needs tmux 3.2 or newer and a suitable Unix-like shell. Local PowerShell/Command Prompt do not require a remote server.
 
 Do not expose a home server's SSH port to the internet just to use NerdSSHell; a trusted LAN or properly managed VPN is enough when it provides connectivity.
 
 ## Route A: an official installer
+
+Versions through 1.2.3 can announce a newer release but fail to download it. Download and install the latest official Windows x64 installer from [Releases](https://github.com/zeidlern/NerdSSHell/releases) manually once; it includes the updater repair introduced in 1.2.4. Save notes, finish local/Standard SSH work and exit normally before installing.
 
 1. Open the project's [Releases](https://github.com/zeidlern/NerdSSHell/releases) page. Choose a release whose notes describe the Windows x64 artifact, its signing status and known limitations. Download the `...-x64-Setup.exe` asset, not GitHub's automatic source-code ZIP.
 2. Compare the download's SHA-256 with the checksum published for that exact asset. In PowerShell, using your real download path:
